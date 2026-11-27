@@ -7,10 +7,7 @@ import {
     deleteProduct
 } from "../controllers/Products.js";
 import { verifyUser } from "../middleware/AuthUser.js";
-import { createRequire } from 'module';
 
-var require = createRequire(import.meta.url);
-var module = { exports: {} };
 
 const router = express.Router();
 
